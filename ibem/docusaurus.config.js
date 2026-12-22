@@ -2,9 +2,9 @@ const config = {
   title: 'Internet Book of Emergency Medicine',
   tagline: 'An open-access, clinician-led emergency medicine reference',
   favicon: 'img/logo.svg',
-  url: 'https://YOUR_GITHUB_USERNAME.github.io',
+  url: 'https://claudiodave.github.io',
   baseUrl: '/ibem/',
-  organizationName: 'YOUR_GITHUB_USERNAME',
+  organizationName: 'claudiodave',
   projectName: 'ibem',
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
@@ -14,7 +14,7 @@ const config = {
       docs: {
         routeBasePath: 'library',
         sidebarPath: './sidebars.js',
-        editUrl: 'https://github.com/YOUR_GITHUB_USERNAME/ibem/tree/main/',
+        editUrl: 'https://github.com/claudiodave/ibem/tree/main/',
       },
       blog: false,
       pages: true,
@@ -40,14 +40,14 @@ const config = {
       items: [
         { to: '/library/introduction', label: 'Library', position: 'left' },
         { to: '/library/approach-to-the-undifferentiated-patient', label: 'Clinical approach', position: 'left' },
-        { href: 'https://github.com/YOUR_GITHUB_USERNAME/ibem', label: 'Contribute', position: 'right' }
+        { href: 'https://github.com/claudiodave/ibem', label: 'Contribute', position: 'right' }
       ]
     },
     footer: {
       style: 'dark',
       links: [
         { title: 'Explore', items: [{ label: 'Clinical library', to: '/library/introduction' }, { label: 'Editorial policy', to: '/library/editorial-policy' }] },
-        { title: 'Project', items: [{ label: 'GitHub', href: 'https://github.com/YOUR_GITHUB_USERNAME/ibem' }] }
+        { title: 'Project', items: [{ label: 'GitHub', href: 'https://github.com/claudiodave/ibem' }] }
       ],
       copyright: `Copyright © ${new Date().getFullYear()} Internet Book of Emergency Medicine.`
     },
