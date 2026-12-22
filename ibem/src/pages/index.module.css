@@ -1,0 +1,23 @@
+.hero {
+  padding: 5rem 0 4rem;
+  color: #fff;
+  background: linear-gradient(125deg, #102c40 0%, #174e67 58%, #287c88 100%);
+}
+.eyebrow { font-size: .75rem; letter-spacing: .14em; font-weight: 700; opacity: .8; }
+.hero h1 { font-size: clamp(2.6rem, 6vw, 4.8rem); line-height: 1.04; letter-spacing: -.04em; margin: 1rem 0; }
+.hero h1 span { color: #9de0d4; }
+.subtitle { font-size: 1.25rem; max-width: 650px; opacity: .92; }
+.actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+.notice { margin-top: 2rem; font-size: .82rem; max-width: 780px; opacity: .78; }
+.sectionHeading { text-align: center; max-width: 700px; margin: 0 auto 2rem; }
+.sectionHeading h2 { font-size: 2.2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+.areaCard { display: block; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 12px; padding: 1.25rem; color: var(--ifm-font-color-base); text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.areaCard:hover { color: var(--ifm-font-color-base); text-decoration: none; transform: translateY(-3px); box-shadow: var(--ifm-global-shadow-md); }
+.areaIcon { font-size: 1.7rem; }
+.areaCard h3 { margin: .7rem 0 .35rem; font-size: 1.1rem; }
+.areaCard p { margin: 0; color: var(--ifm-color-emphasis-700); font-size: .92rem; }
+.band { background: var(--ifm-color-emphasis-100); padding: 3rem 0; }
+.band h2 { text-align: center; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; margin-top: 2rem; }
+.features p { color: var(--ifm-color-emphasis-700); }
