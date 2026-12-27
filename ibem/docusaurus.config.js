@@ -1,5 +1,5 @@
 const config = {
-  title: 'Internet Book of Emergency Medicine',
+  title: 'Emergency Medicine Notes',
   tagline: 'An open-access, clinician-led emergency medicine reference',
   favicon: 'img/logo.svg',
   url: 'https://claudiodave.github.io',
